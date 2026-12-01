@@ -1,0 +1,182 @@
+[
+  {
+    "title": "Editorial appointments",
+    "items": [
+      {
+        "name": "System",
+        "detail": "Editorial board member, July 2024–present.",
+        "journal": true,
+        "status": "current"
+      },
+      {
+        "name": "Metacognition and Learning",
+        "detail": "Incoming editorial board member.",
+        "journal": true,
+        "status": "incoming"
+      }
+    ]
+  },
+  {
+    "title": "Reviewing & examination",
+    "items": [
+      {
+        "name": "Journal peer review",
+        "detail": "Reviewer for more than 20 journals in language education."
+      },
+      {
+        "name": "AAAL conference",
+        "detail": "Reviewer for American Association for Applied Linguistics conference submissions since 2022."
+      },
+      {
+        "name": "Doctoral examination",
+        "detail": "External examiner for PhD theses, The University of Auckland, 2023–present."
+      }
+    ]
+  },
+  {
+    "title": "University and departmental leadership",
+    "collapsible": true,
+    "items": [
+      {
+        "name": "Organising Chair, University Three Minute Thesis Competition",
+        "detail": "HKUST(GZ), 2024–2025 and 2025–2026 cycles."
+      },
+      {
+        "name": "Founder and Organising Chair, Five Minute Research Presentation initiative",
+        "detail": "HKUST(GZ), Spring 2026."
+      },
+      {
+        "name": "Co-Organiser, Academic Presentation Training Camp",
+        "detail": "HKUST(GZ), 2026."
+      },
+      {
+        "name": "Departmental evaluation committees",
+        "detail": "Information Hub and Systems Hub, HKUST(GZ)."
+      },
+      {
+        "name": "Red Bird MPhil selection and interviews",
+        "detail": "Program Selection Committee member and interviewer; 5th Subcommittee member and interviewer for the 2026 Red Bird Challenge Camp, HKUST(GZ)."
+      },
+      {
+        "name": "Academic Advisor, Residential College 1",
+        "detail": "HKUST(GZ)."
+      },
+      {
+        "name": "Faculty awards, recruitment and postgraduate admissions committees",
+        "detail": "UESTC, 2023–2024."
+      },
+      {
+        "name": "Review panels for academic presentation competitions",
+        "detail": "Five-Minute Thesis Competition, UESTC (2020–2024); Public Health Education Speaking Competition, Chengdu University of Traditional Chinese Medicine (2022–2025)."
+      },
+      {
+        "name": "Postgraduate representation",
+        "detail": "Sydney University Postgraduate Representative Association (2017–2018) and Office of Doctoral Studies Committee, Sydney School of Education and Social Work (2015–2018)."
+      }
+    ]
+  },
+  {
+    "title": "Selected journals reviewed",
+    "collapsible": true,
+    "items": [
+      {
+        "name": "Applied Linguistics",
+        "detail": "Peer reviewer, 2024–present.",
+        "journal": true
+      },
+      {
+        "name": "Applied Linguistics Review",
+        "detail": "Peer reviewer, 2022–present.",
+        "journal": true
+      },
+      {
+        "name": "Applied Psychology",
+        "detail": "Peer reviewer, 2024–present.",
+        "journal": true
+      },
+      {
+        "name": "Assessment & Evaluation in Higher Education",
+        "detail": "Peer reviewer, 2023–present.",
+        "journal": true
+      },
+      {
+        "name": "Assessing Writing",
+        "detail": "Peer reviewer, 2021–present.",
+        "journal": true
+      },
+      {
+        "name": "International Journal of Applied Linguistics",
+        "detail": "Peer reviewer, 2023–present.",
+        "journal": true
+      },
+      {
+        "name": "International Review of Applied Linguistics in Language Teaching",
+        "detail": "Peer reviewer, 2021–present.",
+        "journal": true
+      },
+      {
+        "name": "Journal of English for Academic Purposes",
+        "detail": "Peer reviewer, 2020–present.",
+        "journal": true
+      },
+      {
+        "name": "Journal of Psycholinguistic Research",
+        "detail": "Peer reviewer, 2023–present.",
+        "journal": true
+      },
+      {
+        "name": "Journal of Second Language Writing",
+        "detail": "Peer reviewer, 2021–present.",
+        "journal": true
+      },
+      {
+        "name": "Language and Education",
+        "detail": "Peer reviewer, 2024–present.",
+        "journal": true
+      },
+      {
+        "name": "Metacognition and Learning",
+        "detail": "Peer reviewer, 2024–present.",
+        "journal": true
+      },
+      {
+        "name": "Studies in Educational Evaluation",
+        "detail": "Peer reviewer, 2023–present.",
+        "journal": true
+      },
+      {
+        "name": "System",
+        "detail": "Peer reviewer, 2019–present.",
+        "journal": true
+      },
+      {
+        "name": "TESOL Quarterly",
+        "detail": "Peer reviewer, 2020–present.",
+        "journal": true
+      },
+      {
+        "name": "The Asia-Pacific Education Researcher",
+        "detail": "Peer reviewer, 2021–present.",
+        "journal": true
+      }
+    ]
+  },
+  {
+    "title": "Professional memberships & committee service",
+    "items": [
+      {
+        "name": "American Association for Applied Linguistics (AAAL)",
+        "detail": "Member."
+      },
+      {
+        "name": "TESOL International Association",
+        "detail": "Member."
+      },
+      {
+        "name": "中国英汉语比较研究会写作教学与研究专业委员会",
+        "detail": "Committee member.",
+        "lang": "zh-CN"
+      }
+    ]
+  }
+]

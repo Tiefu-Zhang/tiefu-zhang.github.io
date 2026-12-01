@@ -1,0 +1,33 @@
+---
+title: Teaching
+permalink: /teaching/
+description: "Tiefu Zhang’s current HKUST(GZ) teaching: PLED 5001 and UCUG 1051, 1052, and 1053, alongside wider teaching experience in writing and applied linguistics."
+---
+<p class="eyebrow">Teaching & learning</p>
+<h1>Teaching</h1>
+<p class="page-lead">{{ site.data.teaching.scope }}</p>
+<div class="section-links" role="navigation" aria-label="Teaching page sections"><a href="#current-teaching-heading">Current courses</a><a href="#leadership-heading">Leadership</a><a href="#mentoring-heading">Supervision</a><a href="#resources-heading">Resources</a></div>
+<section class="teaching-section" aria-labelledby="current-teaching-heading">
+<h2 id="current-teaching-heading">Current teaching at {{ site.data.teaching.current_institution }}</h2>
+{% for level in site.data.teaching.level_order %}
+{% assign current_courses = site.data.teaching.current_courses | where: 'level', level %}
+{% if current_courses.size > 0 %}<section class="current-course-group" aria-label="{{ level }} courses"><h3>{{ level }}</h3><ul class="course-list current-courses">{% for course in current_courses %}<li><p class="course-code">{{ course.code }}</p><h4>{{ course.title }}</h4>{% if course.term %}<p>{{ course.term }}</p>{% endif %}</li>{% endfor %}</ul></section>{% endif %}
+{% endfor %}
+</section>
+<section class="teaching-section" aria-labelledby="courses-heading">
+<h2 id="courses-heading">Other courses taught</h2>
+<ul class="course-list">{% for course in site.data.teaching.courses %}<li><h3>{{ course.title }}</h3>{% if course.institution or course.term or course.level %}<p>{% if course.institution %}{{ course.institution }}{% endif %}{% if course.term %}{% if course.institution %} · {% endif %}{{ course.term }}{% endif %}{% if course.level %}{% if course.institution or course.term %} · {% endif %}{{ course.level }}{% endif %}</p>{% endif %}</li>{% endfor %}</ul>
+<details class="profile-details"><summary>Teaching experience by institution</summary>{% for group in site.data.teaching.history %}<section class="teaching-history"><h3>{{ group.institution }}</h3><p class="entry-meta">{{ group.period }} · {{ group.unit }}</p><ul>{% for title in group.courses %}<li>{{ title }}</li>{% endfor %}</ul></section>{% endfor %}</details>
+</section>
+<section class="teaching-section" aria-labelledby="leadership-heading"><h2 id="leadership-heading">Curriculum & assessment leadership</h2><p>At HKUST(GZ), my work includes curriculum development, assessment coordination, and academic integrity.</p><ul class="service-list">{% for role in site.data.teaching.leadership %}<li><h4>{{ role.role }}</h4>{% if role.detail %}<p>{{ role.detail }}</p>{% endif %}</li>{% endfor %}</ul></section>
+<section class="teaching-section" aria-labelledby="mentoring-heading"><h2 id="mentoring-heading">Supervision & mentoring</h2><ul class="service-list">{% for role in site.data.teaching.supervision %}<li><h4>{{ role.role }}</h4><p>{{ role.institution }}{% if role.period %} · {{ role.period }}{% endif %}</p>{% if role.detail %}<p>{{ role.detail }}</p>{% endif %}</li>{% endfor %}</ul></section>
+<section class="teaching-section" aria-labelledby="resources-heading">
+<h2 id="resources-heading">Teaching resources</h2>
+<p>{{ site.data.teaching.resources }}</p><ul class="service-list">{% for book in site.data.textbooks %}<li><p class="entry-meta">{{ book.year }} · {{ book.contribution }}</p><h4><em>{{ book.title }}</em></h4><p>{{ book.publisher }}{% if book.edition %} · {{ book.edition }}{% endif %}</p></li>{% endfor %}</ul>
+</section>
+<section class="teaching-section" aria-labelledby="teaching-research-heading">
+<h2 id="teaching-research-heading">Connecting teaching & research</h2>
+<p>My teaching and research interests intersect in second language writing, classroom assessment and feedback, and educational technology.</p>
+<div class="intro-actions"><a class="text-link" href="{{ '/research/' | relative_url }}">Research interests</a><a class="text-link" href="{{ '/publications/' | relative_url }}">Selected publications</a></div>
+</section>
+<p class="home-contact">Teaching enquiries &nbsp;·&nbsp; <a href="mailto:{{ site.author.email }}">{{ site.author.email }}</a></p>

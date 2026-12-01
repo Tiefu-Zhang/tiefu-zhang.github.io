@@ -1,0 +1,21 @@
+---
+title: Publications
+permalink: /publications/
+---
+<p class="eyebrow">Publications</p>
+<h1>Research in print.</h1>
+<p class="page-lead">Selected articles, book chapters, reference entries, and book reviews on language education, writing, feedback, and teaching.</p>
+<p class="publication-intro">For a broader publication record, visit <a href="{{ site.author.googlescholar }}" target="_blank" rel="noopener noreferrer">Google Scholar</a> or <a href="{{ site.author.researchgate }}" target="_blank" rel="noopener noreferrer">ResearchGate</a>.</p>
+<div class="section-links" role="navigation" aria-label="Publication sections"><a href="#published-work">Published work</a><a href="#in-press">In press</a></div>
+<h2 id="published-work">Published work</h2>
+<div class="publication-controls" hidden>
+<label class="search-label" for="publication-search">Search publications</label>
+<div class="search-row"><div class="search-wrap"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg><input type="search" id="publication-search" placeholder="Search by title, author, or journal…" autocomplete="off"></div><label class="year-label" for="publication-year">Year<select id="publication-year" aria-label="Year"><option value="all">All years</option>{% assign pubs = site.publications | sort: 'year' | reverse %}{% assign years = pubs | map: 'year' | uniq %}{% for year in years %}<option value="{{ year }}">{{ year }}</option>{% endfor %}</select></label></div>
+<div class="filter-buttons" role="group" aria-label="Filter by research theme"><button data-filter="all" class="selected" aria-pressed="true">All work</button><button data-filter="writing" aria-pressed="false">Writing & feedback</button><button data-filter="teachers" aria-pressed="false">Teachers & technology</button><button data-filter="emi" aria-pressed="false">EMI</button><button data-filter="pedagogy" aria-pressed="false">Language pedagogy</button><button data-filter="learning" aria-pressed="false">Language learning</button></div>
+<p id="publication-count" class="result-count" role="status" aria-live="polite"></p>
+</div>
+<div id="publication-list">{% assign sorted_pubs = site.publications | sort: 'date' | reverse %}{% for pub in sorted_pubs %}{% include publication-row.html %}{% endfor %}</div>
+<p id="no-results" class="empty-results" hidden>No publications match your search. <button type="button" id="reset-filters">Clear filters</button></p>
+<p class="selection-note">This is a selected bibliography. Publication years follow the publisher’s final issue where available; online-first dates may differ.</p>
+
+<section class="cv-section" id="in-press"><h2>In press</h2><p class="selection-note">Accepted works listed as in press in the author-supplied CV.</p>{% for paper in site.data.in_press %}<article class="publication"><p class="publication-meta">{{ paper.status }}</p><h3>{{ paper.title }}</h3><p class="publication-authors">{{ paper.authors | replace: 'Tiefu Zhang', '<strong>Tiefu Zhang</strong>' }}</p><p class="publication-venue"><em>{{ paper.venue }}</em></p></article>{% endfor %}</section>

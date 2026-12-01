@@ -1,0 +1,72 @@
+# Personal website built on Academic Pages. See README.md for editing/deployment.
+locale: en-US
+title: Tiefu Zhang
+title_separator: "|"
+name: Tiefu Zhang
+description: "Tiefu Zhang’s research in language education, second language writing, feedback literacy, teacher education, and English-medium instruction at HKUST(GZ)."
+url: "https://tiefu-zhang.github.io"
+baseurl: ""
+timezone: Asia/Shanghai
+markdown: kramdown
+highlighter: rouge
+kramdown:
+  input: GFM
+permalink: /:categories/:title/
+include: ["_pages"]
+exclude:
+  - website-source.zip
+  - AGENTS.md
+  - README.md
+  - LICENSE
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - node_modules
+  - package.json
+  - package-lock.json
+  - .bundle
+  - .github
+  - .openai
+  - dist
+  - sources
+  - scripts
+  - markdown_generator
+  - talkmap
+  - talkmap.py
+  - talkmap.ipynb
+  - talkmap_out.ipynb
+  - Dockerfile
+  - docker-compose.yaml
+  - _config_docker.yml
+  - files
+  - tests
+  - assets/css/main.scss
+  - assets/css/fontawesome.scss
+collections:
+  publications:
+    output: true
+    permalink: /publications/:path/
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: academic
+  - scope:
+      path: ""
+      type: publications
+    values:
+      layout: paper
+plugins:
+  - jekyll-sitemap
+author:
+  name: "Tiefu Zhang"
+  avatar: "tiefu-zhang.png"
+  bio: "Assistant Professor of Practice in Language Education"
+  employer: "The Hong Kong University of Science and Technology (Guangzhou)"
+  location: "Guangzhou, China"
+  email: "tiefuzhang@hkust-gz.edu.cn"
+  googlescholar: "https://scholar.google.com/citations?user=rfl4Nm8AAAAJ&hl=en"
+  orcid: "https://orcid.org/0000-0002-6184-1204"
+  researchgate: "https://www.researchgate.net/profile/Tiefu-Zhang"
+  linkedin: "https://www.linkedin.com/in/tiefu-zhang-921445301/"
+  uri: "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page/ZHANG-TIEFU/tiefuzhang"

@@ -1,0 +1,9 @@
+---
+title: Funded projects
+permalink: /projects/
+nav_parent: /research/
+---
+<a class="back-link" href="{{ '/research/' | relative_url }}">Research</a>
+<p class="eyebrow">Research support</p><h1>Funded projects</h1>
+<p class="page-lead">Research and teaching projects in AI-supported language education, assessment, feedback literacy, and curriculum development.</p>
+{% for project in site.data.projects %}{% include project-row.html show_funding=true %}{% endfor %}

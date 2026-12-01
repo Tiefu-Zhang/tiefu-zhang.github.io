@@ -1,0 +1,157 @@
+{
+  "scope": "I teach postgraduate research communication and undergraduate English for university studies at HKUST(GZ). My wider teaching experience covers English writing, academic publishing, and applied linguistics.",
+  "courses": [
+    {
+      "title": "English Writing"
+    },
+    {
+      "title": "Academic Writing and Publishing"
+    },
+    {
+      "title": "Introduction to Applied Linguistics"
+    }
+  ],
+  "resources": "I have co-authored university-level English textbooks and served as an associate editor for language education publications.",
+  "current_institution": "HKUST(GZ)",
+  "level_order": [
+    "Postgraduate",
+    "Undergraduate"
+  ],
+  "current_courses": [
+    {
+      "code": "PLED 5001",
+      "title": "Communicating Research in English",
+      "level": "Postgraduate"
+    },
+    {
+      "code": "UCUG 1051",
+      "title": "English Language for University Studies",
+      "level": "Undergraduate"
+    },
+    {
+      "code": "UCUG 1052",
+      "title": "Academic English for University Studies",
+      "level": "Undergraduate"
+    },
+    {
+      "code": "UCUG 1053",
+      "title": "Advanced Academic English for University Studies",
+      "level": "Undergraduate"
+    }
+  ],
+  "leadership": [
+    {
+      "role": "Pillar Assessment Coordinator",
+      "detail": "Drafted and implemented the Pillar of Language Education Academic Integrity Handbook and the Coursework Assessment Policy and Procedures."
+    },
+    {
+      "role": "Co-Lead, Undergraduate Language Courses Teaching Team"
+    },
+    {
+      "role": "Chair, Hub-Specific Language Courses Working Panel"
+    },
+    {
+      "role": "Course Coordinator, UCUG 1053",
+      "detail": "Advanced Academic English for University Studies."
+    }
+  ],
+  "supervision": [
+    {
+      "period": "Appointed 2023",
+      "role": "Master’s supervision",
+      "institution": "UESTC",
+      "detail": "Admitted and supervised master’s students."
+    },
+    {
+      "period": "2023–Present",
+      "role": "External PhD Thesis Examiner",
+      "institution": "The University of Auckland"
+    },
+    {
+      "period": "2023–2024",
+      "role": "Graduate Thesis/Portfolio Committee member",
+      "institution": "UESTC"
+    },
+    {
+      "role": "Academic Advisor, X-Program",
+      "institution": "HKUST(GZ)"
+    },
+    {
+      "period": "2022–2024",
+      "role": "Undergraduate Innovation and Entrepreneurship Training Program Supervisor",
+      "institution": "UESTC"
+    },
+    {
+      "period": "2025–2026",
+      "role": "Three Minute Thesis (3MT) Coach",
+      "institution": "HKUST(GZ)",
+      "detail": "Academic presentation training for postgraduate students."
+    },
+    {
+      "period": "2026",
+      "role": "Five-Minute Research Presentation (5MRP) Coach",
+      "institution": "HKUST(GZ)",
+      "detail": "Academic presentation training for undergraduate students."
+    }
+  ],
+  "history": [
+    {
+      "institution": "HKUST(GZ)",
+      "unit": "Pillar of Language Education",
+      "period": "Since 2025",
+      "courses": [
+        "DLED 3020 · English Communication I for Information Hub Programs",
+        "DLED 4020 · English Communication II for Information Hub Programs"
+      ]
+    },
+    {
+      "institution": "UESTC",
+      "unit": "School of Foreign Languages · EAP",
+      "period": "2019–2024",
+      "courses": [
+        "College English Integrative Course (reading, writing, listening, and speaking)",
+        "Public Speaking in English",
+        "English Composition I",
+        "Academic Writing and Publishing for Postgraduates"
+      ]
+    },
+    {
+      "institution": "UESTC",
+      "unit": "School of Foreign Languages · Applied linguistics",
+      "period": "2019–2024",
+      "courses": [
+        "Introduction to Linguistics",
+        "Teaching and Researching Second Language Writing",
+        "Second Language Acquisition"
+      ]
+    },
+    {
+      "institution": "The University of Sydney",
+      "unit": "TESOL Centre",
+      "period": "2016–2018",
+      "courses": [
+        "Language Research Methods",
+        "Second Language Acquisition"
+      ]
+    },
+    {
+      "institution": "Assumption University",
+      "unit": "Institute for English Language Education",
+      "period": "2011–2013",
+      "courses": [
+        "Academic English I and II",
+        "Basic English I and II"
+      ]
+    },
+    {
+      "institution": "Southwestern University of Finance and Economics",
+      "unit": "School of Finance · Postgraduate teaching",
+      "period": "Sep 2023–Jan 2024",
+      "courses": [
+        "Business English Writing",
+        "Intercultural Communication in Business",
+        "Critical Thinking for Business Professionals"
+      ]
+    }
+  ]
+}

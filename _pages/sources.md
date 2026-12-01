@@ -1,0 +1,19 @@
+---
+title: Sources & site information
+permalink: /sources/
+---
+<p class="eyebrow">Site information</p>
+<h1>Sources & acknowledgements.</h1>
+<p>Biography, employment, education, teaching, research support, and academic service were updated from information supplied by Tiefu Zhang on 1 December 2026. Publication details were checked against publisher pages and Crossref metadata on 30 November and 1 December 2026. The author-supplied 2026 academic CV was used to expand the professional record.</p>
+<h2>Profile sources</h2>
+<ul><li><a href="{{ site.author.uri }}">HKUST(GZ) faculty profile</a> — portrait, university appointments, affiliation, education, and contact details.</li><li><a href="https://ces.hkust-gz.edu.cn/staff/">College of Education Sciences faculty directory</a> — institutional affiliation and education.</li><li><a href="{{ site.author.linkedin }}">LinkedIn</a> — professional profile and University of Sydney study dates (2014–2019). The full biography and career information were subsequently supplied directly by Tiefu Zhang.</li><li><a href="{{ site.author.researchgate }}">ResearchGate</a> — research interests, previous experience, and publication discovery.</li><li><a href="{{ site.author.googlescholar }}">Google Scholar</a> — linked for the reader’s reference. Automated access was unavailable during preparation; no citation metrics have been reproduced.</li></ul>
+<h2>Profile updates</h2>
+<p>The Master of Data Science at the University of Adelaide is in progress, with expected completion in February 2027. The editorial board role at <em>Metacognition and Learning</em> is an incoming appointment. Current HKUST(GZ) courses and their postgraduate or undergraduate levels were confirmed by Tiefu Zhang on 1 December 2026. Duplicate course entries were consolidated. Semester labels are omitted because no terms were supplied. Additional DLED courses in the CV appear under teaching experience rather than the confirmed current-course list. Research projects, visits, awards, talks, teaching leadership, supervision, and textbook contributions follow the CV.</p>
+<p>Four details were clarified directly by the author: Bachelor of Business at UTS; the University of Sydney research assistantship ended in June 2018; the Assumption University lectureship began in March 2011; and the IMPE leadership appointment began in March 2023.</p>
+<h2>Course references</h2>
+<p>Undergraduate course codes were checked against the <a href="https://ces.hkust-gz.edu.cn/course/undergraduate-common-core/">College of Education Sciences course list</a>; the three undergraduate codes use the UCUG prefix. PLED 5001 and its title are also listed in the university’s <a href="https://fytgs.hkust-gz.edu.cn/programs/2026-27/information-hub-2026-27/internet-of-things-5">2026–27 graduate course information</a>. Teaching assignments and levels follow the author’s confirmation.</p>
+<h2>Publication records</h2>
+<p>The selected bibliography contains 25 published works, including journal articles, book chapters, a reference entry, and book reviews. Two accepted works reported as in press in the CV are listed separately. DOI links are provided where available. Author order follows publisher metadata; final issue years are used where available and can differ from online-first dates. Citation metrics, submitted manuscripts, and journal rankings are omitted.</p>
+<h2>Website</h2>
+<p>Built on the open-source <a href="https://github.com/academicpages/academicpages.github.io">Academic Pages</a> Jekyll template, derived from <a href="https://mmistakes.github.io/minimal-mistakes/">Minimal Mistakes</a>. The original MIT licence is retained in the source repository.</p>
+<p>The site uses no analytics, cookies, contact forms, or external font services. Search and filtering run in your browser.</p>

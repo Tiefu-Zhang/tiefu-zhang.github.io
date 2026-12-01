@@ -1,0 +1,10 @@
+---
+title: Talks & presentations
+permalink: /talks/
+nav_parent: /research/
+---
+<a class="back-link" href="{{ '/research/' | relative_url }}">Research</a>
+<p class="eyebrow">Academic exchange</p><h1>Talks & presentations</h1>
+<div class="section-links" role="navigation" aria-label="Talk sections"><a href="#invited-talks">Invited talks & workshops</a><a href="#conference-talks">Conference presentations</a></div>
+<section id="invited-talks"><h2>Invited talks, workshops & lectures</h2>{% for talk in site.data.talks.invited %}<article class="talk-entry">{% unless talk.period == 'Undated' %}<p class="entry-meta">{{ talk.period }}</p>{% endunless %}<h3>{{ talk.title }}</h3><p>{{ talk.detail }}</p></article>{% endfor %}</section>
+<section id="conference-talks" class="cv-section"><h2>Refereed conference presentations</h2>{% for talk in site.data.talks.refereed %}<article class="talk-entry"><p class="entry-meta">{{ talk.period }}</p><h3>{{ talk.title }}</h3><p>{{ talk.detail }}</p></article>{% endfor %}</section>
