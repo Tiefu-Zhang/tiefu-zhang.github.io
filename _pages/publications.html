@@ -6,7 +6,6 @@ permalink: /publications/
 <h1>Research in print.</h1>
 <p class="page-lead">Selected articles, book chapters, reference entries, and book reviews on language education, writing, feedback, and teaching.</p>
 <p class="publication-intro">For a broader publication record, visit <a href="{{ site.author.googlescholar }}" target="_blank" rel="noopener noreferrer">Google Scholar</a> or <a href="{{ site.author.researchgate }}" target="_blank" rel="noopener noreferrer">ResearchGate</a>.</p>
-<div class="section-links" role="navigation" aria-label="Publication sections"><a href="#published-work">Published work</a><a href="#in-press">In press</a></div>
 <h2 id="published-work">Published work</h2>
 <div class="publication-controls" hidden>
 <label class="search-label" for="publication-search">Search publications</label>
@@ -17,5 +16,3 @@ permalink: /publications/
 <div id="publication-list">{% assign sorted_pubs = site.publications | sort: 'date' | reverse %}{% for pub in sorted_pubs %}{% include publication-row.html %}{% endfor %}</div>
 <p id="no-results" class="empty-results" hidden>No publications match your search. <button type="button" id="reset-filters">Clear filters</button></p>
 <p class="selection-note">This is a selected bibliography. Publication years follow the publisher’s final issue where available; online-first dates may differ.</p>
-
-<section class="cv-section" id="in-press"><h2>In press</h2><p class="selection-note">Accepted works listed as in press in the author-supplied CV.</p>{% for paper in site.data.in_press %}<article class="publication"><p class="publication-meta">{{ paper.status }}</p><h3>{{ paper.title }}</h3><p class="publication-authors">{{ paper.authors | replace: 'Tiefu Zhang', '<strong>Tiefu Zhang</strong>' }}</p><p class="publication-venue"><em>{{ paper.venue }}</em></p></article>{% endfor %}</section>
