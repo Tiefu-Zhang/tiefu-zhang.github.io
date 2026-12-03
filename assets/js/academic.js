@@ -1,3 +1,4 @@
+
 'use strict';
 const menuButton = document.querySelector('.menu-toggle');
 const navigation = document.querySelector('#main-nav');
@@ -52,13 +53,28 @@ if (controls) {
 }
 document.querySelectorAll('.copy-citation').forEach(button => button.addEventListener('click', async () => {
   const status = button.nextElementSibling;
+  const citation = document.querySelector('.citation');
   try {
-    await navigator.clipboard.writeText(button.dataset.citation);
-    status.textContent = 'Citation copied.';
+    if (window.ClipboardItem && navigator.clipboard?.write && citation) {
+      const html = `<html><body><p>${citation.innerHTML}</p></body></html>`;
+      await navigator.clipboard.write([new ClipboardItem({
+        'text/html': new Blob([html], { type: 'text/html' }),
+        'text/plain': new Blob([button.dataset.citation], { type: 'text/plain' })
+      })]);
+      status.textContent = 'Formatted citation copied.';
+    } else {
+      await navigator.clipboard.writeText(button.dataset.citation);
+      status.textContent = 'Citation copied as plain text.';
+    }
   } catch {
-    const range = document.createRange(); range.selectNodeContents(document.querySelector('.citation'));
-    const selection = window.getSelection(); selection.removeAllRanges(); selection.addRange(range);
-    status.textContent = 'Citation selected. Use your device’s copy command.';
+    try {
+      await navigator.clipboard.writeText(button.dataset.citation);
+      status.textContent = 'Citation copied as plain text.';
+    } catch {
+      const range = document.createRange(); range.selectNodeContents(citation);
+      const selection = window.getSelection(); selection.removeAllRanges(); selection.addRange(range);
+      status.textContent = 'Citation selected. Use your device’s copy command.';
+    }
   }
 }));
 const printButton = document.querySelector('.print-page');
