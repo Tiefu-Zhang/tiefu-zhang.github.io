@@ -9,11 +9,11 @@ layout: academic
 {% if page.doi %}<a class="button primary" href="https://doi.org/{{ page.doi }}" target="_blank" rel="noopener noreferrer">View at publisher</a>{% endif %}
 <div class="paper-content">{{ content }}</div>
 <h2>Citation</h2>
-{% assign citation_venue = page.venue %}
+{% assign citation_venue = page.citation_source | default: page.venue %}
 {% unless page.citation contains citation_venue %}{% assign citation_venue = page.venue | split: ' (' | first %}{% endunless %}
 {% capture citation_source %}{{ citation_venue }}{% if page.volume %}, {{ page.volume }}{% endif %}{% endcapture %}
 {% assign citation_source_escaped = citation_source | escape %}
 {% capture citation_source_html %}<em>{{ citation_source_escaped }}</em>{% endcapture %}
 <p class="citation">{{ page.citation | escape | replace: citation_source_escaped, citation_source_html }}</p>
-<button class="button secondary copy-citation" data-citation="{{ page.citation | escape }}" type="button">Copy citation</button><span class="copy-status" role="status"></span>
+<button class="button secondary copy-citation" data-citation="{{ page.citation | escape }}" type="button" aria-describedby="copy-status">Copy citation</button><span class="copy-status" id="copy-status" role="status"></span>
 {% if page.doi %}<p class="doi-line">DOI: <a href="https://doi.org/{{ page.doi }}">{{ page.doi }}</a></p>{% endif %}
