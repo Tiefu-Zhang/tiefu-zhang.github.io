@@ -2,6 +2,6 @@
   <div class="publication-meta"><span>{{ pub.year }}</span><span class="topic-label">{{ pub.topic_label }}</span>{% if pub.kind == 'Chapter' %}<span>Book chapter</span>{% elsif pub.kind == 'Reference entry' %}<span>Reference entry</span>{% elsif pub.kind == 'Book review' %}<span>Book review</span>{% endif %}</div>
   <h3><a href="{{ pub.url | relative_url }}">{{ pub.title }}</a></h3>
   <p class="publication-authors">{{ pub.authors | replace: 'Tiefu Zhang', '<strong>Tiefu Zhang</strong>' }}</p>
-  <p class="publication-venue"><em>{{ pub.venue }}</em>{% if pub.volume %}, {{ pub.volume }}{% endif %}{% if pub.issue %}({{ pub.issue }}){% endif %}{% if pub.pages %}, {{ pub.pages }}{% endif %}.</p>
+  <p class="publication-venue"><em>{{ pub.venue }}{% if pub.volume %}, {{ pub.volume }}{% endif %}</em>{% if pub.issue %}{% unless pub.volume %}, {% endunless %}({{ pub.issue }}){% endif %}{% if pub.pages %}, {{ pub.pages }}{% endif %}.</p>
   <div class="publication-links">{% if pub.doi %}<a href="https://doi.org/{{ pub.doi }}" target="_blank" rel="noopener noreferrer">Publisher / DOI</a>{% endif %}<a href="{{ pub.url | relative_url }}">Details & citation</a></div>
 </article>
