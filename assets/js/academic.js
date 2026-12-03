@@ -34,7 +34,6 @@ if (controls) {
       const selected = button.dataset.filter === topic;
       button.classList.toggle('selected', selected); button.setAttribute('aria-pressed', String(selected));
     });
-    document.querySelector('#publication-count').textContent = `${count} of ${rows.length} selected publications`;
     document.querySelector('#no-results').hidden = count > 0;
   };
   filters.forEach(button => button.addEventListener('click', () => {
