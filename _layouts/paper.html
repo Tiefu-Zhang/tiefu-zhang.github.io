@@ -5,10 +5,15 @@ layout: academic
 <p class="eyebrow">{{ page.year }} · {{ page.topic_label }} · {{ page.kind | default: 'Journal article' }}</p>
 <h1 class="paper-title">{{ page.title }}</h1>
 <p class="paper-authors">{{ page.authors | replace: 'Tiefu Zhang', '<strong>Tiefu Zhang</strong>' }}</p>
-<p><em>{{ page.venue }}</em>{% if page.volume %}, {{ page.volume }}{% endif %}{% if page.issue %}({{ page.issue }}){% endif %}{% if page.pages %}, {{ page.pages }}{% endif %}.</p>
+<p><em>{{ page.venue }}{% if page.volume %}, {{ page.volume }}{% endif %}</em>{% if page.issue %}{% unless page.volume %}, {% endunless %}({{ page.issue }}){% endif %}{% if page.pages %}, {{ page.pages }}{% endif %}.</p>
 {% if page.doi %}<a class="button primary" href="https://doi.org/{{ page.doi }}" target="_blank" rel="noopener noreferrer">View at publisher</a>{% endif %}
 <div class="paper-content">{{ content }}</div>
 <h2>Citation</h2>
-<p class="citation">{{ page.citation }}</p>
+{% assign citation_venue = page.venue %}
+{% unless page.citation contains citation_venue %}{% assign citation_venue = page.venue | split: ' (' | first %}{% endunless %}
+{% capture citation_source %}{{ citation_venue }}{% if page.volume %}, {{ page.volume }}{% endif %}{% endcapture %}
+{% assign citation_source_escaped = citation_source | escape %}
+{% capture citation_source_html %}<em>{{ citation_source_escaped }}</em>{% endcapture %}
+<p class="citation">{{ page.citation | escape | replace: citation_source_escaped, citation_source_html }}</p>
 <button class="button secondary copy-citation" data-citation="{{ page.citation | escape }}" type="button">Copy citation</button><span class="copy-status" role="status"></span>
 {% if page.doi %}<p class="doi-line">DOI: <a href="https://doi.org/{{ page.doi }}">{{ page.doi }}</a></p>{% endif %}
