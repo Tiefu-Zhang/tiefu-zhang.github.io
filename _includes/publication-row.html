@@ -1,4 +1,4 @@
-<article class="publication" data-topic="{{ pub.topic | escape }}" data-year="{{ pub.year }}" data-search="{{ pub.title | append: ' ' | append: pub.authors | append: ' ' | append: pub.venue | append: ' ' | append: pub.kind | downcase | escape }}">
+<article class="publication" data-topic="{{ pub.topic | escape }}" data-year="{{ pub.year }}" data-search="{{ pub.title | append: ' ' | append: pub.authors | append: ' ' | append: pub.venue | append: ' ' | append: pub.kind | append: ' ' | append: pub.doi | append: ' ' | append: pub.year | downcase | escape }}">
   <div class="publication-meta"><span>{{ pub.year }}</span><span class="topic-label">{{ pub.topic_label }}</span>{% if pub.kind == 'Chapter' %}<span>Book chapter</span>{% elsif pub.kind == 'Reference entry' %}<span>Reference entry</span>{% elsif pub.kind == 'Book review' %}<span>Book review</span>{% endif %}</div>
   <h3><a href="{{ pub.url | relative_url }}">{{ pub.title }}</a></h3>
   <p class="publication-authors">{{ pub.authors | replace: 'Tiefu Zhang', '<strong>Tiefu Zhang</strong>' }}</p>
