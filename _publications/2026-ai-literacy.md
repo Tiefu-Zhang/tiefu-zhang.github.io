@@ -8,7 +8,8 @@ doi: "10.1002/9781118784235.eelt1118"
 topic: "teachers"
 topic_label: "Teacher education & AI"
 kind: "Reference entry"
-citation: "Zhang, T. (2026). AI Literacy for L2 Teachers. The TESOL Encyclopedia of English Language Teaching, 1–8. https://doi.org/10.1002/9781118784235.eelt1118"
+citation_source: "The TESOL encyclopedia of English language teaching"
+citation: "Zhang, T. (2026). AI literacy for L2 teachers. In J. I. Liontas (Ed.), The TESOL encyclopedia of English language teaching (pp. 1–8). Wiley. https://doi.org/10.1002/9781118784235.eelt1118"
 pages: "1–8"
 ---
 
