@@ -8,7 +8,8 @@ description: "Tiefu Zhang is an Assistant Professor of Practice in Language Educ
 <h1>Tiefu Zhang</h1>
 <p class="intro-lead">I am an Assistant Professor of Practice in Language Education at <a href="https://www.hkust-gz.edu.cn/">HKUST(GZ)</a>.</p>
 <p class="intro-text">My research focuses on second language acquisition, classroom assessment and feedback, English-medium instruction in higher education, educational technology, and teacher education.</p>
-<p class="intro-text">Previously, I was an Associate Professor of Applied Linguistics and Head of the Institute for Multilingual Practice and Education at UESTC. I earned my PhD in Education from the University of Sydney in 2019 and am nearing completion of a Master of Data Science at the University of Adelaide.</p>
+<p class="intro-text">Previously, I was an Associate Professor of Applied Linguistics and Head of the Institute for Multilingual Practice and Education at the University of Electronic Science and Technology of China (UESTC).</p>
+<p class="intro-text">I earned my PhD in Education from the University of Sydney in 2019 and am completing a Master of Data Science at the University of Adelaide, with expected completion in February 2027.</p>
 <div class="intro-actions"><a class="text-link" href="{{ '/research/' | relative_url }}">Research</a><a class="text-link" href="{{ '/publications/' | relative_url }}">Publications</a><a class="text-link" href="{{ '/teaching/' | relative_url }}">Teaching</a><a class="text-link" href="{{ site.author.linkedin }}" target="_blank" rel="noopener noreferrer">Connect on LinkedIn</a></div>
 </div>
 <section class="research-overview" aria-labelledby="research-heading">
